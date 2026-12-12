@@ -150,10 +150,15 @@ The full portfolio is available in English at [akaletekoffilevis.vercel.app](htt
 
 ## Stack
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs,dotnet,blazor,react,nextjs,ts,js,flutter,dart,python,java,kotlin,php,html,css,tailwind,postgres,mysql,sqlite,supabase,firebase,docker,git,github,githubactions,linux,vercel,vscode,visualstudio&theme=dark">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,blazor,react,nextjs,ts,js,flutter,dart,python,java,kotlin,php,html,css,tailwind,postgres,mysql,sqlite,supabase,firebase,docker,git,github,githubactions,linux,vercel,vscode,visualstudio&theme=light" alt="Stack : C#, .NET, Blazor, React, Next.js, TypeScript, JavaScript, Flutter, Dart, Python, Java, Kotlin, PHP, HTML, CSS, Tailwind, PostgreSQL, MySQL, SQLite, Supabase, Firebase, Docker, Git, GitHub, GitHub Actions, Linux, Vercel, VS Code, Visual Studio" width="100%">
-</picture>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,blazor,react,nextjs,ts,js,python,java,kotlin&theme=dark" alt="Stack backend & frontend" height="48">
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,flutter,dart,html,css,tailwind,postgres,mysql,sqlite,supabase,firebase&theme=dark" alt="Stack mobile & données" height="48">
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,linux,vercel,vscode,visualstudio&theme=dark" alt="Stack outils & DevOps" height="48">
+</p>
 
 ## Activité
 
