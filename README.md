@@ -1,4 +1,4 @@
-<a href="https://akaletekoffilevis.vercel.app">
+﻿<a href="https://akaletekoffilevis.vercel.app">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d9488,100:14b8a6&height=180&section=header&text=Koffi%20L%C3%A9vis%20AKALETE&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%C2%B7%20Niamey%2C%20Niger&descAlignY=58&descSize=18" width="100%" alt="Koffi Lévis AKALETE — Full Stack Developer, Niamey, Niger">
 </a>
 
@@ -110,13 +110,6 @@ The full portfolio is available in English at [akaletekoffilevis.vercel.app](htt
 </td>
 </tr>
 </table>
-
-### Autres réalisations
-
-| Projet | En bref | Liens |
-| --- | --- | --- |
-| **Ouoba Daniel** | Portfolio client pour un graphiste et formateur. | [Site ↗](https://ouobadaniel.vercel.app) · [Code ↗](https://github.com/akaletekoffilevis/ouobadaniel) |
-| **Scaffold Docs** | Site de documentation de Scaffolder-CLI. | [Site ↗](https://scaffolder-cli.vercel.app) · [Code ↗](https://github.com/akaletekoffilevis/scaffold-docs) |
 
 ## Stack
 
