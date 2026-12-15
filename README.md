@@ -1,4 +1,4 @@
-﻿<a href="https://akaletekoffilevis.vercel.app">
+<a href="https://akaletekoffilevis.vercel.app">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d9488,100:14b8a6&height=180&section=header&text=Koffi%20L%C3%A9vis%20AKALETE&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%C2%B7%20Niamey%2C%20Niger&descAlignY=58&descSize=18" width="100%" alt="Koffi Lévis AKALETE — Full Stack Developer, Niamey, Niger">
 </a>
 
@@ -19,9 +19,7 @@ Je suis **Koffi Lévis AKALETE**, développeur full stack à **Niamey, au Niger*
 ## En ce moment
 
 - **Je construis [Scaffolder CLI](https://github.com/akaletekoffilevis/Scaffolder-CLI)** : un générateur de projets universel en .NET (AOT), 47 commandes, 15 écosystèmes, publié sur Homebrew.
-- **Je développe [Récup](https://github.com/akaletekoffilevis/recup)** : une plateforme de récupération et de réemploi d’objets usés.
-- **Je maintiens [GROVIA](https://github.com/akaletekoffilevis/grovia-eco)** : un SaaS qui accompagne les entrepreneurs de l’idée au résultat.
-- **Je publie avec [LinkedIn Scheduler](https://github.com/akaletekoffilevis/linkedin-scheduler)** : un pipeline Python qui programme des posts LinkedIn depuis des fichiers Markdown.
+- **Je maintiens [Bible LSG](https://github.com/akaletekoffilevis/Bible)** : une PWA hors-ligne de la Bible Louis Segond (recherche, TTS, plan de lecture sur 365 jours).
 
 <details>
 <summary><b>English version</b></summary>
@@ -30,9 +28,7 @@ Je suis **Koffi Lévis AKALETE**, développeur full stack à **Niamey, au Niger*
 I’m **Koffi Lévis AKALETE**, a full stack developer based in **Niamey, Niger**. I design and ship complete applications: secure C# / .NET APIs, Blazor and Next.js interfaces, and Flutter mobile apps. What drives me is taking a real need — a local business, an association, a community — and turning it into a product that works on an entry-level phone as well as on a desktop.
 
 - **Building [Scaffolder CLI](https://github.com/akaletekoffilevis/Scaffolder-CLI)**: a universal project generator in .NET (AOT), 47 commands, 15 ecosystems, published on Homebrew.
-- **Developing [Récup](https://github.com/akaletekoffilevis/recup)**: a platform for recovering and reusing worn-out objects.
-- **Maintaining [GROVIA](https://github.com/akaletekoffilevis/grovia-eco)**: a SaaS that guides entrepreneurs from idea to launch.
-- **Publishing with [LinkedIn Scheduler](https://github.com/akaletekoffilevis/linkedin-scheduler)**: a Python pipeline that schedules LinkedIn posts from Markdown files.
+- **Maintaining [Bible LSG](https://github.com/akaletekoffilevis/Bible)**: an offline-first PWA of the Louis Segond Bible (search, TTS, 365-day reading plan).
 
 The full portfolio is available in English at [akaletekoffilevis.vercel.app](https://akaletekoffilevis.vercel.app).
 
@@ -68,72 +64,48 @@ The full portfolio is available in English at [akaletekoffilevis.vercel.app](htt
 <tr>
 <td width="50%" valign="top">
 
-### GameVault <img src="https://img.shields.io/badge/-En%20ligne-22c55e?style=flat-square" alt="En ligne" height="18">
+### Portfolio <img src="https://img.shields.io/badge/-En%20ligne-22c55e?style=flat-square" alt="En ligne" height="18">
 
-**Conception et développement** · catalogue de jeux PC avec une API REST documentée, architecture propre en trois couches, tests d’intégration.
+**Conception et développement** · mon portfolio personnel (Next.js, React, TypeScript) avec tableau de bord admin et API backend.
 
-`.NET 10` `ASP.NET Core` `EF Core` `xUnit`
+`Next.js` `React` `TypeScript` `Tailwind CSS`
 
-[Code ↗](https://github.com/akaletekoffilevis/GameVault)
-
-</td>
-<td width="50%" valign="top">
-
-### Grovia <img src="https://img.shields.io/badge/-En%20construction-f59e0b?style=flat-square" alt="En construction" height="18">
-
-**Conception et développement** · SaaS qui accompagne les entrepreneurs de l’idée au résultat : apprentissage, découverte, emploi, entrepreneuriat.
-
-`Next.js` `TypeScript` `Supabase` `Prisma`
-
-[Code ↗](https://github.com/akaletekoffilevis/grovia-eco) · [Démo ↗](https://akaletekoffilevis.github.io/grovia-eco/)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Le Baobab Gabonais <img src="https://img.shields.io/badge/-En%20ligne-22c55e?style=flat-square" alt="En ligne" height="18">
-
-**Conception et développement** · site vitrine d’un restaurant gabonais à Niamey : menu, réservation, SEO, données structurées.
-
-`Next.js 16` `React 19` `Tailwind CSS 4`
-
-[Code ↗](https://github.com/akaletekoffilevis/baobab-gabonais) · [Site ↗](https://baobab-gabonais.vercel.app)
+[Code ↗](https://github.com/akaletekoffilevis/my-sweet-portfolio)
 
 </td>
 <td width="50%" valign="top">
 
-### OptiGrowth <img src="https://img.shields.io/badge/-En%20ligne-22c55e?style=flat-square" alt="En ligne" height="18">
+### Ouoba Daniel <img src="https://img.shields.io/badge/-En%20ligne-22c55e?style=flat-square" alt="En ligne" height="18">
 
-**Conception et développement** · site institutionnel d’une agence de transformation digitale et de formation à Niamey.
+**Conception et développement** · portfolio client pour un graphiste et formateur à Niamey : galerie, dashboard admin, Supabase.
 
-`Next.js 16` `React 19` `TypeScript` `Tailwind CSS 4`
+`Next.js` `React` `Supabase` `TypeScript`
 
-[Code ↗](https://github.com/akaletekoffilevis/optigrowth-site) · [Site ↗](https://opti-growth.vercel.app/)
+[Site ↗](https://ouobadaniel.vercel.app) · [Code ↗](https://github.com/akaletekoffilevis/ouobadaniel)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### Expressio <img src="https://img.shields.io/badge/-En%20développement-f59e0b?style=flat-square" alt="En développement" height="18">
+### Portfolio Admin <img src="https://img.shields.io/badge/-En%20ligne-22c55e?style=flat-square" alt="En ligne" height="18">
 
-**Conception et développement** · livraison collaborative et e-commerce simplifié pour les villes africaines : 4 acteurs, suivi temps réel, Mobile Money.
+**Conception et développement** · tableau de bord d'administration React (gestion du contenu du portfolio).
 
-`Flutter` `Dart` `Firebase` `Riverpod`
+`React` `TypeScript` `Tailwind CSS`
 
-[Code ↗](https://github.com/akaletekoffilevis/Expressio)
+[Code ↗](https://github.com/akaletekoffilevis/portfolio-admin)
 
 </td>
 <td width="50%" valign="top">
 
-### ECOM'SHOP <img src="https://img.shields.io/badge/-En%20ligne-22c55e?style=flat-square" alt="En ligne" height="18">
+### Portfolio API <img src="https://img.shields.io/badge/-En%20ligne-22c55e?style=flat-square" alt="En ligne" height="18">
 
-**Conception et développement** · boutique en ligne pour le Niger : catalogue, panier, commandes, administration, paiement WhatsApp.
+**Conception et développement** · API backend ASP.NET Core 10 pour le portfolio (authentification, données).
 
-`Next.js 16` `TypeScript` `Supabase` `Tailwind CSS 4`
+`.NET 10` `ASP.NET Core` `C#`
 
-[Code ↗](https://github.com/akaletekoffilevis/ecomshop)
+[Code ↗](https://github.com/akaletekoffilevis/portfolio-api)
 
 </td>
 </tr>
@@ -143,10 +115,8 @@ The full portfolio is available in English at [akaletekoffilevis.vercel.app](htt
 
 | Projet | En bref | Liens |
 | --- | --- | --- |
-| **Mondje** | Grand livre de transactions pour une coopérative (hackathon). | [Code ↗](https://github.com/akaletekoffilevis/mondje) |
-| **YouTube Downloader** | Téléchargeur YouTube multi-plateforme (7 releases). | [Code ↗](https://github.com/akaletekoffilevis/youtube-downloader) |
-| **Le Baobab Gabonais** | Site vitrine d’un restaurant gabonais à Niamey. | [Site ↗](https://baobab-gabonais.vercel.app) · [Code ↗](https://github.com/akaletekoffilevis/baobab-gabonais) |
 | **Ouoba Daniel** | Portfolio client pour un graphiste et formateur. | [Site ↗](https://ouobadaniel.vercel.app) · [Code ↗](https://github.com/akaletekoffilevis/ouobadaniel) |
+| **Scaffold Docs** | Site de documentation de Scaffolder-CLI. | [Site ↗](https://scaffolder-cli.vercel.app) · [Code ↗](https://github.com/akaletekoffilevis/scaffold-docs) |
 
 ## Stack
 
@@ -154,7 +124,7 @@ The full portfolio is available in English at [akaletekoffilevis.vercel.app](htt
   <img src="https://skillicons.dev/icons?i=cs,dotnet,blazor,react,nextjs,ts,js,python,java,kotlin&theme=dark" alt="Stack backend & frontend" height="48">
 </p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,flutter,dart,html,css,tailwind,postgres,mysql,sqlite,supabase,firebase&theme=dark" alt="Stack mobile & donnees" height="48">
+  <img src="https://skillicons.dev/icons?i=php,flutter,dart,html,css,tailwind,postgres,mysql,sqlite,supabase,firebase&theme=dark" alt="Stack mobile & données" height="48">
 </p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,linux,vercel,vscode,visualstudio&theme=dark" alt="Stack outils & DevOps" height="48">
