@@ -14,25 +14,11 @@
 
 <br>
 
-Je suis **Koffi Lévis AKALETE**, développeur full stack à **Niamey, au Niger**. Je conçois et mets en ligne des applications complètes : API sécurisées en C# / .NET, interfaces Blazor et Next.js, applications mobiles Flutter. Ce qui me motive, c’est de partir d’un besoin réel — un commerce local, une association, une communauté — et d’en faire un produit qui marche aussi bien sur un téléphone d’entrée de gamme que sur un ordinateur.
+I am **Koffi Lévis AKALETE**, a full-stack developer based in Niamey, Niger. I design and deploy complete applications, including secure APIs built with C#/.NET, user interfaces, website and mobile apps . What drives me is taking a real-world need—whether for a local business, an organization, or a community—and transforming it into a functional product that performs seamlessly, whether accessed from an entry-level smartphone or a computer.
 
-## En ce moment
 
-- **Je construis [Scaffolder CLI](https://github.com/akaletekoffilevis/Scaffolder-CLI)** : un générateur de projets universel en .NET (AOT), 47 commandes, 15 écosystèmes, publié sur Homebrew.
-- **Je maintiens [Bible LSG](https://github.com/akaletekoffilevis/Bible)** : une PWA hors-ligne de la Bible Louis Segond (recherche, TTS, plan de lecture sur 365 jours).
+My full portfolio is available at [akaletekoffilevis.vercel.app](https://akaletekoffilevis.vercel.app).
 
-<details>
-<summary><b>English version</b></summary>
-<br>
-
-I’m **Koffi Lévis AKALETE**, a full stack developer based in **Niamey, Niger**. I design and ship complete applications: secure C# / .NET APIs, Blazor and Next.js interfaces, and Flutter mobile apps. What drives me is taking a real need — a local business, an association, a community — and turning it into a product that works on an entry-level phone as well as on a desktop.
-
-- **Building [Scaffolder CLI](https://github.com/akaletekoffilevis/Scaffolder-CLI)**: a universal project generator in .NET (AOT), 47 commands, 15 ecosystems, published on Homebrew.
-- **Maintaining [Bible LSG](https://github.com/akaletekoffilevis/Bible)**: an offline-first PWA of the Louis Segond Bible (search, TTS, 365-day reading plan).
-
-The full portfolio is available in English at [akaletekoffilevis.vercel.app](https://akaletekoffilevis.vercel.app).
-
-</details>
 
 ## Projets
 
@@ -61,55 +47,8 @@ The full portfolio is available in English at [akaletekoffilevis.vercel.app](htt
 
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-
-### Portfolio <img src="https://img.shields.io/badge/-En%20ligne-22c55e?style=flat-square" alt="En ligne" height="18">
-
-**Conception et développement** · mon portfolio personnel (Next.js, React, TypeScript) avec tableau de bord admin et API backend.
-
-`Next.js` `React` `TypeScript` `Tailwind CSS`
-
-[Code ↗](https://github.com/akaletekoffilevis/my-sweet-portfolio)
-
-</td>
-<td width="50%" valign="top">
-
-### Ouoba Daniel <img src="https://img.shields.io/badge/-En%20ligne-22c55e?style=flat-square" alt="En ligne" height="18">
-
-**Conception et développement** · portfolio client pour un graphiste et formateur à Niamey : galerie, dashboard admin, Supabase.
-
-`Next.js` `React` `Supabase` `TypeScript`
-
-[Site ↗](https://ouobadaniel.vercel.app) · [Code ↗](https://github.com/akaletekoffilevis/ouobadaniel)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Portfolio Admin <img src="https://img.shields.io/badge/-En%20ligne-22c55e?style=flat-square" alt="En ligne" height="18">
-
-**Conception et développement** · tableau de bord d'administration React (gestion du contenu du portfolio).
-
-`React` `TypeScript` `Tailwind CSS`
-
-[Code ↗](https://github.com/akaletekoffilevis/portfolio-admin)
-
-</td>
-<td width="50%" valign="top">
-
-### Portfolio API <img src="https://img.shields.io/badge/-En%20ligne-22c55e?style=flat-square" alt="En ligne" height="18">
-
-**Conception et développement** · API backend ASP.NET Core 10 pour le portfolio (authentification, données).
-
-`.NET 10` `ASP.NET Core` `C#`
-
-[Code ↗](https://github.com/akaletekoffilevis/portfolio-api)
-
-</td>
-</tr>
 </table>
+
 
 ## Stack
 
