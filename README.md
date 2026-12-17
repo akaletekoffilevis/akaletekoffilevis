@@ -57,7 +57,7 @@ My full portfolio is available at [akaletekoffilevis.vercel.app](https://akalete
 ## Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,blazor,react,nextjs,ts,js,python,java,kotlin&theme=dark" alt="Stack backend & frontend" height="48">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,react,nextjs,ts,js,python,java,kotlin&theme=dark" alt="Stack backend & frontend" height="48">
 </p>
 
 
